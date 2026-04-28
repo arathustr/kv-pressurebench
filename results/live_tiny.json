@@ -1,0 +1,63 @@
+{
+  "backend": "torch_hf",
+  "cost_time": {
+    "backend": "torch_hf",
+    "cost_unit": "local_wall_seconds",
+    "episodes_completed": 0,
+    "episodes_failed": 1,
+    "failure": "torch or transformers is not importable",
+    "gpu_memory_gb": 16.0,
+    "gpu_model": "NVIDIA GeForce RTX 4060 Ti",
+    "tokens_processed": 0,
+    "wall_time_s": 0.0
+  },
+  "manifest": "C:\\26spring\\\u901f\u6210\u9879\u76ee\\\u9879\u76eehub\\hotforge_projects\\kv-pressurebench\\artifacts\\runs\\live-tiny\\manifest.json",
+  "preset": "rtx4060ti-live",
+  "run_id": "live-tiny",
+  "summary": {
+    "by_policy": {
+      "full_gpu": {
+        "completed": 0,
+        "episodes": 1,
+        "failed": 1,
+        "max_tpot_ms": 0.0,
+        "peak_kv_gib": 0.0,
+        "probe_count": 0,
+        "retrieval_accuracy": null,
+        "retrieval_correct": 0
+      }
+    },
+    "episodes": [
+      {
+        "backend": "torch_hf",
+        "cost_unit": "local_wall_seconds",
+        "detail": "ModuleNotFoundError(\"No module named 'torch'\")",
+        "fail_reason": "torch or transformers is not importable",
+        "gpu_seconds": 0.0,
+        "max_predicted_tpot_ms": 0.0,
+        "peak_live_kv_tokens": 0,
+        "policy": "full_gpu",
+        "policy_description": "Transformers generate() with default full KV cache.",
+        "predicted_peak_kv_bytes": 0,
+        "predicted_peak_kv_gib": 0.0,
+        "predicted_wall_time_s": 0.0,
+        "preset": "rtx4060ti-live",
+        "probe_count": 0,
+        "processed_events": 0,
+        "retrieval_accuracy": null,
+        "retrieval_correct": 0,
+        "stall_events": 0,
+        "status": "failed",
+        "tokens_processed": 0,
+        "trace": "code-repair-loop",
+        "trace_events": 0,
+        "trace_total_tokens": 0
+      }
+    ],
+    "totals": {
+      "completed": 0,
+      "episodes": 1,
+      "failed": 1
+    }
+  }
+}

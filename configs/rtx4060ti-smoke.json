@@ -1,0 +1,26 @@
+{
+  "preset": "rtx4060ti-smoke",
+  "backend": "sim",
+  "model": "qwen2p5-1p5b-instruct",
+  "policies": [
+    "full_gpu",
+    "naive_truncate",
+    "summary_evict",
+    "sliding_window",
+    "cpu_offload_sim",
+    "quantized_kv_sim"
+  ],
+  "control_variable": "kv_residency_policy",
+  "held_constant": [
+    "trace_fixture",
+    "fixture_seed",
+    "model_kv_accounting",
+    "batch_size",
+    "generation_tokens"
+  ],
+  "hardware_target": {
+    "gpu": "NVIDIA GeForce RTX 4060 Ti",
+    "memory_gb": 16
+  }
+}
+

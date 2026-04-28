@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use KV PressureBench, cite the repository and generated evidence package."
+title: "KV PressureBench"
+version: "0.1.0"
+date-released: "2026-04-29"
+authors:
+  - name: "KV PressureBench contributors"
+license: "MIT"
+

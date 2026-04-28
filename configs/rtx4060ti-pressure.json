@@ -1,0 +1,17 @@
+{
+  "preset": "rtx4060ti-pressure",
+  "backend": "sim",
+  "model": "llama-7b-gqa-sim",
+  "purpose": "Simulator-only pressure boundary that can expose full_gpu KV OOM on a 16GB-class budget.",
+  "policies": [
+    "full_gpu",
+    "naive_truncate",
+    "summary_evict",
+    "sliding_window",
+    "cpu_offload_sim",
+    "quantized_kv_sim"
+  ],
+  "window_tokens": 2048,
+  "control_variable": "kv_residency_policy",
+  "note": "This is not a live 7B throughput claim. It is an analytic KV pressure run."
+}

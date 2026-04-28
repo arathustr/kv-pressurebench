@@ -1,0 +1,11 @@
+{
+  "backend": "torch_hf",
+  "cost_unit": "local_wall_seconds",
+  "episodes_completed": 0,
+  "episodes_failed": 1,
+  "failure": "torch or transformers is not importable",
+  "gpu_memory_gb": 16.0,
+  "gpu_model": "NVIDIA GeForce RTX 4060 Ti",
+  "tokens_processed": 0,
+  "wall_time_s": 0.0
+}

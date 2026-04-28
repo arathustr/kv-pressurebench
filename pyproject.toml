@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kv-pressurebench"
+version = "0.1.0"
+description = "Deterministic KV-cache pressure benchmark for local agent-shaped traces."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "KV PressureBench contributors" }]
+keywords = ["kv-cache", "inference", "agents", "benchmark", "reproducibility"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3.11",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = []
+
+[project.optional-dependencies]
+bench = ["pandas>=2.2", "pyarrow>=15"]
+live = ["torch>=2.2", "transformers>=4.44", "accelerate>=0.30"]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+kvpb = "kv_pressurebench.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+

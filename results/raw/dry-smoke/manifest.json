@@ -1,0 +1,68 @@
+{
+  "artifacts": {
+    "cost_time": "cost_time.json",
+    "env": "env.json",
+    "limitations": "limitations.md",
+    "manifest": "manifest.json",
+    "metrics_csv": "metrics.csv",
+    "metrics_jsonl": "metrics.jsonl",
+    "report": "report.md",
+    "summary": "summary.json",
+    "trace_events_jsonl": "trace_events.jsonl"
+  },
+  "backend": "sim",
+  "command": "kvpb run --preset tiny-ci --backend sim --out 'artifacts\\runs\\dry-smoke' --results-json 'results\\dry_smoke.json'",
+  "config": {
+    "backend": "sim",
+    "base_tpot_ms": 4.0,
+    "batch_size": 1,
+    "block_size": 16,
+    "command": "kvpb run --preset tiny-ci --backend sim --out 'artifacts\\runs\\dry-smoke' --results-json 'results\\dry_smoke.json'",
+    "generation_tokens": 16,
+    "hardware": {
+      "cpu_offload_bandwidth_gbps": 24.0,
+      "gpu_memory_bytes": 17179869184,
+      "gpu_memory_gb": 16.0,
+      "name": "NVIDIA GeForce RTX 4060 Ti",
+      "reserve_bytes": 2147483648,
+      "reserve_gb": 2.0
+    },
+    "max_events": null,
+    "model": {
+      "attention_heads": 8,
+      "dtype_bytes": 2,
+      "head_dim": 64,
+      "kv_bytes_per_token": 24576,
+      "kv_heads": 8,
+      "layers": 12,
+      "name": "tiny-agent-transformer",
+      "parameter_bytes": 536870912,
+      "source": "synthetic CI/smoke model"
+    },
+    "paging_overhead": 1.08,
+    "policies": [
+      "full_gpu",
+      "naive_truncate",
+      "summary_evict",
+      "sliding_window",
+      "cpu_offload_sim",
+      "quantized_kv_sim"
+    ],
+    "preset_name": "tiny-ci",
+    "seed": 13,
+    "stall_tpot_ms": 1000.0,
+    "summary_budget_tokens": 1024,
+    "tpot_ms_per_1k_kv_tokens": 0.08,
+    "trace_scale": "tiny",
+    "traces": [
+      "code-repair-loop"
+    ],
+    "window_tokens": null
+  },
+  "created_unix": 1777396396.632981,
+  "package_version": "0.1.0",
+  "preset": "tiny-ci",
+  "run_id": "dry-smoke",
+  "schema_version": "kvpb.evidence.v1",
+  "thesis": "Long-running local agents collapse because their tool traces turn KV residency into the bottleneck before model reasoning quality becomes the limiting factor."
+}

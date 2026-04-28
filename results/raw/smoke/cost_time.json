@@ -1,0 +1,10 @@
+{
+  "backend": "sim",
+  "cost_unit": "local_wall_seconds_plus_simulated_gpu_seconds",
+  "episodes_completed": 24,
+  "episodes_failed": 0,
+  "gpu_memory_gb": 16.0,
+  "gpu_model": "NVIDIA GeForce RTX 4060 Ti",
+  "tokens_processed": 670062,
+  "wall_time_s": 0.009414499974809587
+}

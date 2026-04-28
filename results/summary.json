@@ -1,0 +1,402 @@
+{
+  "benchmark_table": [
+    {
+      "backend": "sim",
+      "completed": 1,
+      "episodes": 1,
+      "failed": 0,
+      "max_tpot_ms": 4.4208,
+      "peak_kv_gib": 0.130122,
+      "policy": "cpu_offload_sim",
+      "policy_description": "Keep a GPU window resident and simulate CPU KV offload for older tokens.",
+      "preset": "tiny-ci",
+      "retrieval_accuracy": 1.0,
+      "run_id": "dry-smoke",
+      "source": "artifacts/runs/dry-smoke/summary.json"
+    },
+    {
+      "backend": "sim",
+      "completed": 1,
+      "episodes": 1,
+      "failed": 0,
+      "max_tpot_ms": 4.4208,
+      "peak_kv_gib": 0.130122,
+      "policy": "full_gpu",
+      "policy_description": "Keep every token's KV cache resident on GPU.",
+      "preset": "tiny-ci",
+      "retrieval_accuracy": 1.0,
+      "run_id": "dry-smoke",
+      "source": "artifacts/runs/dry-smoke/summary.json"
+    },
+    {
+      "backend": "sim",
+      "completed": 1,
+      "episodes": 1,
+      "failed": 0,
+      "max_tpot_ms": 4.4208,
+      "peak_kv_gib": 0.130122,
+      "policy": "naive_truncate",
+      "policy_description": "Keep only the most recent active tokens.",
+      "preset": "tiny-ci",
+      "retrieval_accuracy": 1.0,
+      "run_id": "dry-smoke",
+      "source": "artifacts/runs/dry-smoke/summary.json"
+    },
+    {
+      "backend": "sim",
+      "completed": 1,
+      "episodes": 1,
+      "failed": 0,
+      "max_tpot_ms": 4.4208,
+      "peak_kv_gib": 0.065061,
+      "policy": "quantized_kv_sim",
+      "policy_description": "Keep all KV resident but simulate lower-bit KV cache storage.",
+      "preset": "tiny-ci",
+      "retrieval_accuracy": 1.0,
+      "run_id": "dry-smoke",
+      "source": "artifacts/runs/dry-smoke/summary.json"
+    },
+    {
+      "backend": "sim",
+      "completed": 1,
+      "episodes": 1,
+      "failed": 0,
+      "max_tpot_ms": 4.4208,
+      "peak_kv_gib": 0.130122,
+      "policy": "sliding_window",
+      "policy_description": "Bound live KV with a larger sliding attention window.",
+      "preset": "tiny-ci",
+      "retrieval_accuracy": 1.0,
+      "run_id": "dry-smoke",
+      "source": "artifacts/runs/dry-smoke/summary.json"
+    },
+    {
+      "backend": "sim",
+      "completed": 1,
+      "episodes": 1,
+      "failed": 0,
+      "max_tpot_ms": 4.4208,
+      "peak_kv_gib": 0.130122,
+      "policy": "summary_evict",
+      "policy_description": "Evict old payload tokens into a bounded synthetic summary budget.",
+      "preset": "tiny-ci",
+      "retrieval_accuracy": 1.0,
+      "run_id": "dry-smoke",
+      "source": "artifacts/runs/dry-smoke/summary.json"
+    },
+    {
+      "backend": "sim",
+      "completed": 4,
+      "episodes": 4,
+      "failed": 0,
+      "max_tpot_ms": 18.29596,
+      "peak_kv_gib": 0.23625,
+      "policy": "cpu_offload_sim",
+      "policy_description": "Keep a GPU window resident and simulate CPU KV offload for older tokens.",
+      "preset": "rtx4060ti-smoke",
+      "retrieval_accuracy": 1.0,
+      "run_id": "smoke",
+      "source": "artifacts/runs/smoke/summary.json"
+    },
+    {
+      "backend": "sim",
+      "completed": 4,
+      "episodes": 4,
+      "failed": 0,
+      "max_tpot_ms": 14.01128,
+      "peak_kv_gib": 0.963457,
+      "policy": "full_gpu",
+      "policy_description": "Keep every token's KV cache resident on GPU.",
+      "preset": "rtx4060ti-smoke",
+      "retrieval_accuracy": 1.0,
+      "run_id": "smoke",
+      "source": "artifacts/runs/smoke/summary.json"
+    },
+    {
+      "backend": "sim",
+      "completed": 4,
+      "episodes": 4,
+      "failed": 0,
+      "max_tpot_ms": 9.47456,
+      "peak_kv_gib": 0.23625,
+      "policy": "naive_truncate",
+      "policy_description": "Keep only the most recent active tokens.",
+      "preset": "rtx4060ti-smoke",
+      "retrieval_accuracy": 0.916667,
+      "run_id": "smoke",
+      "source": "artifacts/runs/smoke/summary.json"
+    },
+    {
+      "backend": "sim",
+      "completed": 4,
+      "episodes": 4,
+      "failed": 0,
+      "max_tpot_ms": 14.01128,
+      "peak_kv_gib": 0.481729,
+      "policy": "quantized_kv_sim",
+      "policy_description": "Keep all KV resident but simulate lower-bit KV cache storage.",
+      "preset": "rtx4060ti-smoke",
+      "retrieval_accuracy": 1.0,
+      "run_id": "smoke",
+      "source": "artifacts/runs/smoke/summary.json"
+    },
+    {
+      "backend": "sim",
+      "completed": 4,
+      "episodes": 4,
+      "failed": 0,
+      "max_tpot_ms": 10.94912,
+      "peak_kv_gib": 0.4725,
+      "policy": "sliding_window",
+      "policy_description": "Bound live KV with a larger sliding attention window.",
+      "preset": "rtx4060ti-smoke",
+      "retrieval_accuracy": 1.0,
+      "run_id": "smoke",
+      "source": "artifacts/runs/smoke/summary.json"
+    },
+    {
+      "backend": "sim",
+      "completed": 4,
+      "episodes": 4,
+      "failed": 0,
+      "max_tpot_ms": 10.21184,
+      "peak_kv_gib": 0.354375,
+      "policy": "summary_evict",
+      "policy_description": "Evict old payload tokens into a bounded synthetic summary budget.",
+      "preset": "rtx4060ti-smoke",
+      "retrieval_accuracy": 1.0,
+      "run_id": "smoke",
+      "source": "artifacts/runs/smoke/summary.json"
+    },
+    {
+      "backend": "sim",
+      "completed": 4,
+      "episodes": 4,
+      "failed": 0,
+      "max_tpot_ms": 23.54524,
+      "peak_kv_gib": 0.27,
+      "policy": "cpu_offload_sim",
+      "policy_description": "Keep a GPU window resident and simulate CPU KV offload for older tokens.",
+      "preset": "rtx4060ti-pressure",
+      "retrieval_accuracy": 1.0,
+      "run_id": "pressure-boundary",
+      "source": "artifacts/runs/pressure-boundary/summary.json"
+    },
+    {
+      "backend": "sim",
+      "completed": 0,
+      "episodes": 4,
+      "failed": 4,
+      "max_tpot_ms": 50.76925,
+      "peak_kv_gib": 0.64125,
+      "policy": "full_gpu",
+      "policy_description": "Keep every token's KV cache resident on GPU.",
+      "preset": "rtx4060ti-pressure",
+      "retrieval_accuracy": null,
+      "run_id": "pressure-boundary",
+      "source": "artifacts/runs/pressure-boundary/summary.json"
+    },
+    {
+      "backend": "sim",
+      "completed": 4,
+      "episodes": 4,
+      "failed": 0,
+      "max_tpot_ms": 12.57344,
+      "peak_kv_gib": 0.27,
+      "policy": "naive_truncate",
+      "policy_description": "Keep only the most recent active tokens.",
+      "preset": "rtx4060ti-pressure",
+      "retrieval_accuracy": 0.0,
+      "run_id": "pressure-boundary",
+      "source": "artifacts/runs/pressure-boundary/summary.json"
+    },
+    {
+      "backend": "sim",
+      "completed": 0,
+      "episodes": 4,
+      "failed": 4,
+      "max_tpot_ms": 29.435315,
+      "peak_kv_gib": 0.562148,
+      "policy": "quantized_kv_sim",
+      "policy_description": "Keep all KV resident but simulate lower-bit KV cache storage.",
+      "preset": "rtx4060ti-pressure",
+      "retrieval_accuracy": null,
+      "run_id": "pressure-boundary",
+      "source": "artifacts/runs/pressure-boundary/summary.json"
+    },
+    {
+      "backend": "sim",
+      "completed": 4,
+      "episodes": 4,
+      "failed": 0,
+      "max_tpot_ms": 12.57344,
+      "peak_kv_gib": 0.27,
+      "policy": "sliding_window",
+      "policy_description": "Bound live KV with a larger sliding attention window.",
+      "preset": "rtx4060ti-pressure",
+      "retrieval_accuracy": 0.0,
+      "run_id": "pressure-boundary",
+      "source": "artifacts/runs/pressure-boundary/summary.json"
+    },
+    {
+      "backend": "sim",
+      "completed": 4,
+      "episodes": 4,
+      "failed": 0,
+      "max_tpot_ms": 12.57344,
+      "peak_kv_gib": 0.27,
+      "policy": "summary_evict",
+      "policy_description": "Evict old payload tokens into a bounded synthetic summary budget.",
+      "preset": "rtx4060ti-pressure",
+      "retrieval_accuracy": 1.0,
+      "run_id": "pressure-boundary",
+      "source": "artifacts/runs/pressure-boundary/summary.json"
+    },
+    {
+      "backend": "torch_hf",
+      "completed": 0,
+      "episodes": 1,
+      "failed": 1,
+      "max_tpot_ms": 0.0,
+      "peak_kv_gib": 0.0,
+      "policy": "full_gpu",
+      "policy_description": "Transformers generate() with default full KV cache.",
+      "preset": "rtx4060ti-live",
+      "retrieval_accuracy": null,
+      "run_id": "live-tiny",
+      "source": "artifacts/runs/live-tiny/summary.json"
+    }
+  ],
+  "generated_unix": 1777396411.5532496,
+  "key_results": {
+    "ablation_source_run_id": "pressure-boundary",
+    "full_gpu": {
+      "completed": 0,
+      "completion_rate": 0.0,
+      "delta_completed_vs_full_gpu": 0,
+      "delta_failed_vs_full_gpu": 0,
+      "delta_max_tpot_ms_vs_full_gpu": 0.0,
+      "delta_peak_kv_gib_vs_full_gpu": 0.0,
+      "delta_retrieval_accuracy_vs_full_gpu": null,
+      "episodes": 4,
+      "failed": 4,
+      "max_tpot_ms": 50.76925,
+      "peak_kv_gib": 0.64125,
+      "policy": "full_gpu",
+      "policy_description": "Keep every token's KV cache resident on GPU.",
+      "retrieval_accuracy": null,
+      "role": "baseline"
+    },
+    "policies_completed_all_episodes": [
+      "cpu_offload_sim",
+      "naive_truncate",
+      "sliding_window",
+      "summary_evict"
+    ],
+    "policies_with_perfect_retrieval": [
+      "cpu_offload_sim",
+      "summary_evict"
+    ],
+    "result_files": {
+      "ablation": "results/ablation.json",
+      "environment": "results/environment.json",
+      "raw": "results/raw/",
+      "summary": "results/summary.json"
+    },
+    "source_run_count": 4
+  },
+  "package_version": "0.1.0",
+  "schema_version": "kvpb.summary.v1",
+  "source_runs": [
+    {
+      "backend": "sim",
+      "command": "kvpb run --preset tiny-ci --backend sim --out 'artifacts\\runs\\dry-smoke' --results-json 'results\\dry_smoke.json'",
+      "cost_time": {
+        "backend": "sim",
+        "cost_unit": "local_wall_seconds_plus_simulated_gpu_seconds",
+        "episodes_completed": 6,
+        "episodes_failed": 0,
+        "gpu_memory_gb": 16.0,
+        "gpu_model": "NVIDIA GeForce RTX 4060 Ti",
+        "tokens_processed": 31560,
+        "wall_time_s": 0.0008757000323385
+      },
+      "path": "artifacts/runs/dry-smoke",
+      "preset": "tiny-ci",
+      "run_id": "dry-smoke",
+      "totals": {
+        "completed": 6,
+        "episodes": 6,
+        "failed": 0
+      }
+    },
+    {
+      "backend": "sim",
+      "command": "kvpb run --preset rtx4060ti-smoke --backend sim --out 'artifacts\\runs\\smoke' --results-json 'results\\rtx4060ti_smoke.json'",
+      "cost_time": {
+        "backend": "sim",
+        "cost_unit": "local_wall_seconds_plus_simulated_gpu_seconds",
+        "episodes_completed": 24,
+        "episodes_failed": 0,
+        "gpu_memory_gb": 16.0,
+        "gpu_model": "NVIDIA GeForce RTX 4060 Ti",
+        "tokens_processed": 670062,
+        "wall_time_s": 0.009414499974809587
+      },
+      "path": "artifacts/runs/smoke",
+      "preset": "rtx4060ti-smoke",
+      "run_id": "smoke",
+      "totals": {
+        "completed": 24,
+        "episodes": 24,
+        "failed": 0
+      }
+    },
+    {
+      "backend": "sim",
+      "command": "kvpb run --preset rtx4060ti-pressure --backend sim --window-tokens 2048 --out 'artifacts\\runs\\pressure-boundary' --results-json 'results\\pressure_boundary.json'",
+      "cost_time": {
+        "backend": "sim",
+        "cost_unit": "local_wall_seconds_plus_simulated_gpu_seconds",
+        "episodes_completed": 16,
+        "episodes_failed": 8,
+        "gpu_memory_gb": 16.0,
+        "gpu_model": "NVIDIA GeForce RTX 4060 Ti",
+        "tokens_processed": 496138,
+        "wall_time_s": 0.008307600044645369
+      },
+      "path": "artifacts/runs/pressure-boundary",
+      "preset": "rtx4060ti-pressure",
+      "run_id": "pressure-boundary",
+      "totals": {
+        "completed": 16,
+        "episodes": 24,
+        "failed": 8
+      }
+    },
+    {
+      "backend": "torch_hf",
+      "command": "kvpb run --preset rtx4060ti-live --backend torch_hf --model hf-internal-testing/tiny-random-GPT2LMHeadModel --max-new-tokens 8 --out 'artifacts\\runs\\live-tiny' --results-json 'results\\live_tiny.json'",
+      "cost_time": {
+        "backend": "torch_hf",
+        "cost_unit": "local_wall_seconds",
+        "episodes_completed": 0,
+        "episodes_failed": 1,
+        "failure": "torch or transformers is not importable",
+        "gpu_memory_gb": 16.0,
+        "gpu_model": "NVIDIA GeForce RTX 4060 Ti",
+        "tokens_processed": 0,
+        "wall_time_s": 0.0
+      },
+      "path": "artifacts/runs/live-tiny",
+      "preset": "rtx4060ti-live",
+      "run_id": "live-tiny",
+      "totals": {
+        "completed": 0,
+        "episodes": 1,
+        "failed": 1
+      }
+    }
+  ],
+  "thesis": "Long-running local agents collapse because their tool traces turn KV residency into the bottleneck before model reasoning quality becomes the limiting factor."
+}
